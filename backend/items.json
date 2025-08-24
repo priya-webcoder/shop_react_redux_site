@@ -1,0 +1,103 @@
+{
+  "items": [
+    [
+      {
+        "id": "001",
+        "image": "wedding dress.jpg",
+        "company": "Zara",
+        "item_name": "Elegant White Lace Wedding Dress",
+        "original_price": 45999,
+        "current_price": 32999,
+        "discount_percentage": 28,
+        "return_period": 30,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.8, "count": 210 }
+      },
+
+      {
+        "id": "003",
+        "image": "pink dress.jpg",
+        "company": "Forever 21",
+        "item_name": "Floral Pink Summer Dress",
+        "original_price": 2599,
+        "current_price": 1299,
+        "discount_percentage": 50,
+        "return_period": 14,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.3, "count": 420 }
+      },
+      {
+        "id": "004",
+        "image": "Groom dress.jpeg",
+        "company": "Raymond",
+        "item_name": "Men's Classic Groom Sherwani",
+        "original_price": 35999,
+        "current_price": 27999,
+        "discount_percentage": 22,
+        "return_period": 30,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.7, "count": 95 }
+      },
+      {
+        "id": "002",
+        "image": "black dress.jpg",
+        "company": "H&M",
+        "item_name": "Women's Classic Black Evening Dress",
+        "original_price": 4999,
+        "current_price": 2999,
+        "discount_percentage": 40,
+        "return_period": 14,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.5, "count": 650 }
+      },
+      {
+        "id": "005",
+        "image": "tshirt_women.jpg",
+        "company": "Roadster",
+        "item_name": "Casual Cotton Women's T-Shirt",
+        "original_price": 999,
+        "current_price": 499,
+        "discount_percentage": 50,
+        "return_period": 14,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.2, "count": 2100 }
+      },
+      {
+        "id": "006",
+        "image": "white shoes.jpg",
+        "company": "Nike",
+        "item_name": "Men's White Running Shoes",
+        "original_price": 7499,
+        "current_price": 6999,
+        "discount_percentage": 7,
+        "return_period": 14,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.6, "count": 880 }
+      },
+      {
+        "id": "007",
+        "image": "Black-tshirt.jpg",
+        "company": "The Indian Garage Co",
+        "item_name": "Men's Slim Fit Black T-Shirt",
+        "original_price": 1499,
+        "current_price": 749,
+        "discount_percentage": 50,
+        "return_period": 14,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.4, "count": 1200 }
+      },
+      {
+        "id": "008",
+        "image": "blue t-shirt.jpg",
+        "company": "Levi's",
+        "item_name": "Casual Blue Round Neck T-Shirt",
+        "original_price": 1899,
+        "current_price": 999,
+        "discount_percentage": 47,
+        "return_period": 14,
+        "delivery_date": "10 Oct 2023",
+        "rating": { "stars": 4.3, "count": 1500 }
+      }
+    ]
+  ]
+}
